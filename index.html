@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <!-- Elegant and Playful Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Theme and Design - Pastel Palette */
+        :root {
+            --pastel-pink: #ffe4e1;
+            --pastel-blue: #e0f7fa;
+            --pastel-purple: #f3e5f5;
+            --text-dark: #4a4a4a;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-dark);
+            text-align: center;
+            scroll-behavior: smooth;
+            overflow-x: hidden; /* Prevents horizontal scroll */
+        }
+
+        h1, h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        section {
+            position: relative; /* Allows us to pin images to the corners of each section */
+            padding: 80px 20px;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .photo-frame {
+            width: 300px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+
+        /* Sections */
+        #intro { background-color: var(--pastel-pink); }
+        #apology { background-color: var(--pastel-blue); }
+        #inspiration { background-color: var(--pastel-purple); } /* Changed from memories */
+
+        #proposal {
+            background-color: var(--pastel-pink);
+            display: none;
+            animation: fadeIn 2s;
+        }
+
+        /* Interactive Elements */
+        .btn {
+            background-color: #ffb6c1;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-family: 'Quicksand', sans-serif;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            margin-top: 20px;
+            z-index: 20; /* Keeps button clickable */
+            position: relative;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: #ff99a8;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Floating Corner Images for Slides */
+        .floating-img {
+            position: absolute;
+            width: 150px; 
+            height: auto;
+            border-radius: 8px;
+            border: 4px solid white;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+            z-index: 10; 
+        }
+
+        /* Positioning classes */
+        .top-left {
+            top: 30px;
+            left: 30px;
+            transform: rotate(-5deg);
+        }
+
+        .top-right {
+            top: 30px;
+            right: 30px;
+            transform: rotate(5deg);
+        }
+
+        /* Hover effect */
+        .floating-img:hover {
+            transform: scale(1.15) rotate(0deg);
+            z-index: 15;
+        }
+        
+        /* Mobile adjustment to prevent images overlapping text too much */
+        @media (max-width: 768px) {
+            .floating-img {
+                width: 100px;
+                top: 15px;
+            }
+            .top-left { left: 15px; }
+            .top-right { right: 15px; }
+        }
+        /* Mobile adjustments for text and main images */
+        @media (max-width: 768px) {
+            h1, h2 {
+                font-size: 2.2rem; /* Scales down the big cursive text */
+            }
+            .photo-frame {
+                width: 100%;
+                max-width: 300px; /* Ensures the picture doesn't break the screen width */
+            }
+            p {
+                font-size: 1.1rem;
+                padding: 0 10px; /* Adds a little breathing room on the sides */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Intro Section (Slide 1) -->
+    <section id="intro">
+        <!-- Image 1: Top Left -->
+        <img src="img1.png" alt="Memory 1" class="floating-img top-left">
+        
+        <h1>To My Favorite Person</h1>
+        <p>I made this little page just for you. Scroll down when you're ready.</p>
+        <a href="#apology" class="btn" style="text-decoration: none;">Let's Go ❤️</a>
+    </section>
+
+    <!-- Apology Section (Slide 2) -->
+    <section id="apology">
+        <!-- Image 2: Top Right -->
+        <img src="img2.png" alt="Memory 2" class="floating-img top-right">
+        
+        <h2>I'm Sorry...</h2>
+        <!-- <img src="" alt="Us" class="photo-frame"> -->
+        <p>I want to start by saying I'm sorry for the times I've let you down or made things harder than they needed to be. You mean the world to me, and my biggest goal is to make things right and make you smile every single day.</p>
+    </section>
+
+    <!-- Inspiration Section (Slide 3 - Replaced Memories) -->
+    <section id="inspiration">
+        <!-- Image 3: Top Left -->
+        <img src="img3.png" alt="Memory 3" class="floating-img top-left">
+        
+        <h2>Our Inspiration</h2>
+        <!-- Replace this placeholder with your Virat and Anushka photo -->
+        <img src="virat.png" alt="Virat and Anushka" class="photo-frame">
+        <p>Just like Virat and Anushka, we've built a world of our own. You are my biggest strength, my partner in every adventure, and the reason I always want to be better. I want us to keep building a beautiful, silly, and unbreakable bond just like them.</p>
+        
+        <button class="btn" onclick="revealProposal()">I have one more question for you...</button>
+    </section>
+
+    <!-- Proposal Section -->
+    <section id="proposal">
+        <h2>Will You Marry Me?</h2>
+        <img src="img4.png" alt="Proposal" class="photo-frame">
+        <p>I promise to love you, support you, and be your best friend for the rest of our lives. You are my today and all of my tomorrows.</p>
+        
+        <audio id="bg-music" loop>
+            <source src="lovemeornot.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <script>
+        function revealProposal() {
+            const proposalSection = document.getElementById('proposal');
+            proposalSection.style.display = 'flex';
+            const music = document.getElementById('bg-music');
+            music.play();
+            proposalSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
